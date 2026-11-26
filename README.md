@@ -56,7 +56,7 @@ Email **one ZIP file**, named `YourName_CaseB.zip`, containing:
 - **`Results.xlsx`**: One worksheet containing your **full name**, **Case B: The Credit Hold Decision**, all three outputs, and your **Go / No-Go / Modified Plan** recommendation with a short explanation and supporting numbers. Label each result clearly; include units (USD and days).
 - **`code/`**: Your Python and/or SQL files, plus a short text file explaining how to run them and any important assumptions.
 
-Keep the recommendation concise. If you used AI tools, briefly state which tools you used, for what, and how you checked their output. You should be able to explain your submitted code.
+If you used AI tools, briefly state which tools you used, for what, and how you checked their output in Results.xlsx Submissions tab. You should be able to explain your submitted code.
 
 **Time allowed:** 48 hours.
 
