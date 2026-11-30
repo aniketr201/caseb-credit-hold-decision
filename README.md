@@ -84,7 +84,7 @@ fx_rates | One exchange rate for one currency in one month (72 rows) | rate_mont
 ### Getting started
 
 - The source data files are in the `input_data/` folder.
-- `Data Dictionary.xlsx` explains the columns and provides examples.
+- `Data_Dictionary_Case_B.xlsx` explains the columns and provides examples.
 - Use `submission_yourname_caseb/` as the sample submission format. It includes `Results.xlsx` and a `code/` folder.
 - You can fork this repository or download the files and folders you need. Make sure your working copy includes the source data, data dictionary, and sample submission folder.
 
@@ -109,8 +109,6 @@ fx_rates | One exchange rate for one currency in one month (72 rows) | rate_mont
 2. Complete `Results.xlsx`, including the `Submission` and `AI Declaration` tab, and put your code in the `code/` folder.
 3. Zip the completed folder as `YourName_CaseB.zip`.
 4. Email the ZIP as instructed.
-
-**Time allowed:** 72 hours. **Expected effort:** 6-8 hours.
 
 ## 9. Using AI tools (you must tell us)
 
